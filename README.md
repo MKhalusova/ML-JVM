@@ -10,6 +10,8 @@ Curated list of machine learning and deep learning frameworks and resources for 
 
 [DJL](https://github.com/awslabs/djl): Open-source, high-level, engine-agnostic Java framework for deep learning. DJL is designed to be easy to get started with and simple to use for Java developers.
 
+[Fornax4j](https://github.com/liberation-data/fornax4j): Runs open models for text, images, speech and music on the GPU inside the JVM, through llama.cpp, stable-diffusion.cpp, whisper.cpp and other native engines via Java's FFM API.
+
 ## Machine Learning
 [dagli](https://github.com/linkedin/dagli): Framework for defining machine learning models, including feature generation and transformations, as directed acyclic graphs (DAGs). - linkedin/dagli
 
